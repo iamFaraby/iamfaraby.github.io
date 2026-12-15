@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fingerprint | Software for Private &amp; Fraud Investigators</title>
+<meta name="description" content="Search by username, email or phone. Built for private and fraud investigators. Search across platforms, review matching profiles and follow new leads as results arrive.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%231e6dd5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="site-header">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="index.html" aria-label="fingerprint.to home">
+      <svg class="mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg-mark" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#1e3a8a"/>
+          </linearGradient>
+        </defs>
+        <rect x="1" y="1" width="22" height="22" rx="6" fill="url(#lg-mark)"/>
+        <path d="M12 6.5c-2.6 0-4.7 2.1-4.7 4.7v2.2c0 1.3.3 2.5.9 3.6M12 8.9c-1.3 0-2.3 1-2.3 2.3v2.2c0 1.2.2 2.3.7 3.3M12 11.3c.6 0 1.1.5 1.1 1.1v2.4c0 1.4-.4 2.7-1.1 3.8M14.3 15.9c.2-.8.3-1.7.3-2.5v-2.2c0-1.4-.6-2.7-1.5-3.6M16.7 11.2c0-2.6-2.1-4.7-4.7-4.7" stroke="#bfdbfe" stroke-width="1.1" stroke-linecap="round"/>
+      </svg>
+      <span>fingerprint.to</span>
+    </a>
+    <div class="nav-links">
+      <a href="demo.html">Demo</a>
+      <a href="#features">Features</a>
+      <a href="#security">Security</a>
+      <a href="#" data-toast="Pricing page is outside this replica">Pricing</a>
+      <a href="#" data-toast="Blog is outside this replica">Blog</a>
+    </div>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#" data-toast="Login is outside this replica">Log in</a>
+      <a class="btn btn-primary" href="#" data-toast="Sign up is outside this replica">Sign up</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <h1>
+          <span class="solid">Search by</span>
+          <span class="outline">username, email</span>
+          <span class="outline">or phone.</span>
+        </h1>
+        <p class="hero-lede">Built for private and fraud investigators. Search across platforms, review matching profiles and follow new leads as results arrive.</p>
+
+        <div class="segmented" role="group" aria-label="Search type" data-segmented>
+          <button type="button" aria-pressed="true" data-type="username">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.5 19c1.3-2.4 3.3-3.6 5.5-3.6s4.2 1.2 5.5 3.6"/></svg>
+            Username
+          </button>
+          <button type="button" aria-pressed="false" data-type="email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+            Email
+          </button>
+          <button type="button" aria-pressed="false" data-type="phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2.2 2A17 17 0 0 1 3 6.2 2 2 0 0 1 5 4Z"/></svg>
+            Phone
+          </button>
+        </div>
+
+        <form class="search-row" data-hero-search>
+          <div class="search-field">
+            <svg class="lead-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="text" id="hero-query" placeholder="Enter a username..." aria-label="Username" autocomplete="off">
+            <svg class="target-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg>
+          </div>
+          <button class="btn btn-primary" type="submit">
+            <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            Search
+          </button>
+        </form>
+
+        <p class="legal">By using this search you agree to our <a href="#" data-toast="Terms page is outside this replica">Terms</a> and <a href="#" data-toast="Privacy page is outside this replica">Privacy Policy</a>.<br>We don't store any data from the search results. <a href="#" data-toast="Opt out page is outside this replica">Opt out</a>.</p>
+
+        <div class="try-me" aria-hidden="true">
+          TRY ME
+          <svg viewBox="0 0 100 78" fill="none">
+            <defs>
+              <marker id="tm-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M2 1L8 5L2 9" fill="none" stroke="#3b82f6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </marker>
+            </defs>
+            <path d="M8 70 C 34 74, 62 62, 68 40 C 72 24, 66 14, 56 9" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" marker-end="url(#tm-arrow)"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- app mockup -->
+      <div class="mock-wrap" aria-hidden="true">
+        <div class="mock-glow"></div>
+        <div class="app-window">
+          <div class="browser-bar">
+            <div class="browser-tabs">
+              <span class="browser-tab"><span class="fav" style="background:linear-gradient(135deg,#3b82f6,#1e3a8a)"></span>Fingerprint | Software for Privat...</span>
+              <span class="browser-tab active"><span class="fav" style="background:linear-gradient(135deg,#3b82f6,#1e3a8a)"></span>Social Search | Fingerprint</span>
+              <span style="color:#6c6c6c;font-size:13px;margin-left:4px">+</span>
+              <span class="browser-dots">
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/></svg>
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg>
+              </span>
+            </div>
+            <div class="browser-url">
+              <svg class="lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+              <span class="url"><b>fingerprint.to</b>/dashboard/search?q=john_doe</span>
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8L6.6 19.6l1-6L3.3 9.4l6-.9L12 3Z"/></svg>
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+            </div>
+          </div>
+
+          <div class="app-body">
+            <aside class="app-side">
+              <div class="side-brand">
+                <svg class="mark" viewBox="0 0 24 24" fill="none"><rect x="1" y="1" width="22" height="22" rx="6" fill="#1e6dd5"/><path d="M12 6.5c-2.6 0-4.7 2.1-4.7 4.7v2.2c0 1.3.3 2.5.9 3.6M12 8.9c-1.3 0-2.3 1-2.3 2.3v2.2c0 1.2.2 2.3.7 3.3M14.3 15.9c.2-.8.3-1.7.3-2.5v-2.2c0-1.4-.6-2.7-1.5-3.6" stroke="#bfdbfe" stroke-width="1.1" stroke-linecap="round"/></svg>
+                fingerprint.to
+              </div>
+              <div class="side-item active">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                Social Search
+              </div>
+              <div class="side-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c1.2-3.4 3.6-5 6.5-5s5.3 1.6 6.5 5"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 15.4c2.3.2 4.2 1.6 5 4.6"/></svg>
+                People Search
+              </div>
+              <div class="side-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+                History
+              </div>
+              <div class="side-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg>
+                Settings
+              </div>
+              <div class="side-foot">
+                <div class="tokens"><span>TOKENS LEFT</span><span>1,250 / 1,250</span></div>
+                <div class="bar"><i></i></div>
+                <div class="email">user@example.com</div>
+                <div class="logout">
+                  <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 17l5-5-5-5M15 12H3M15 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/></svg>
+                  Log out
+                </div>
+              </div>
+            </aside>
+
+            <div class="app-main">
+              <div class="mock-search">
+                <div class="mock-seg">
+                  <span class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.5 19c1.3-2.4 3.3-3.6 5.5-3.6s4.2 1.2 5.5 3.6"/></svg>Username</span>
+                  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Email</span>
+                  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2.2 2A17 17 0 0 1 3 6.2 2 2 0 0 1 5 4Z"/></svg>Phone</span>
+                </div>
+                <div class="mock-input">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                  <span class="q">john_doe</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg>
+                </div>
+                <span class="mock-go">
+                  <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  Search <kbd>↵ 2</kbd>
+                </span>
+              </div>
+
+              <div class="mock-meta"><b>38</b> profiles found · 2.8s</div>
+              <div class="mock-disc">
+                <span>Discovered 2</span>
+                <span class="chip">@johndoe99 · Reddit</span>
+                <span class="chip">@jdoe_yt · YouTube</span>
+                <span class="chip muted">Hide @john_doe</span>
+              </div>
+
+              <div class="mock-toolbar">
+                <span class="f-input">
+                  <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                  Filter results...
+                </span>
+                <span class="tbtn">
+                  <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5h18l-7 8v6l-4-2v-4L3 5Z"/></svg>
+                  Filters
+                </span>
+                <span style="font-size:9px;color:#8a8a8a">38 found</span>
+                <span class="spacer"></span>
+                <span class="views">
+                  <span class="on"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span>
+                  <span><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg></span>
+                </span>
+                <span class="tbtn">
+                  <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v11M7 11l5 5 5-5M4 20h16"/></svg>
+                  Export
+                </span>
+              </div>
+
+              <div class="mock-grid">
+                <div class="pcard">
+                  <div class="banner"></div>
+                  <div class="avatar"></div>
+                  <div class="plat"><span class="dot" style="background:#333"></span>Github <span class="verified">✓</span></div>
+                  <div class="pname">john-doe</div>
+                  <div class="phandle">@john-doe</div>
+                  <div class="bio">backend engineer · rust &amp; go enthusiast</div>
+                  <div class="stat"><b>567</b> <span>Followers</span></div>
+                  <div class="stat"><span>Location: San Francisco, CA</span></div>
+                  <div class="stat"><span>Joined: Jun 20, 2018</span></div>
+                  <div class="more">▸ +2 more fields</div>
+                </div>
+                <div class="pcard">
+                  <div class="banner" style="background:linear-gradient(120deg,#3a1414,#7a1f1f 55%,#2a1010)"></div>
+                  <div class="avatar"></div>
+                  <div class="plat"><span class="dot" style="background:#ff0000"></span>Youtube <span class="verified">✓</span></div>
+                  <div class="pname">John Doe</div>
+                  <div class="phandle">@jdoe_yt</div>
+                  <div class="bio">tech reviews &amp; tutorials · 2M+ total views</div>
+                  <div class="stat"><b>24.8K</b> <span>Followers</span></div>
+                  <div class="stat"><b>156</b> <span>Posts</span></div>
+                  <div class="stat"><span>Joined: Mar 15, 2017</span></div>
+                  <div class="more">▸ +1 more field</div>
+                </div>
+                <div class="pcard">
+                  <div class="plat" style="margin-top:0"><span class="dot" style="background:#111;border:1px solid #333"></span>Twitter <span class="verified">✓</span></div>
+                  <div class="pname">John Doe</div>
+                  <div class="phandle">@john_doe</div>
+                  <div class="bio">SWE @CloudCorp · opinions are my own</div>
+                  <div class="stat"><b>3.8K</b> <span>Followers</span> <b>2.1K</b> <span>Following</span> <b>1.2K</b> <span>Posts</span></div>
+                  <div class="stat"><span>Location: SF Bay Area</span></div>
+                  <div class="more">▸ +3 more fields</div>
+                </div>
+                <div class="pcard">
+                  <div class="plat" style="margin-top:0"><span class="dot" style="background:#ff4500"></span>Reddit</div>
+                  <div class="pname">johndoe99</div>
+                  <div class="phandle">@johndoe99</div>
+                  <div class="bio">r/rust mod · r/golang contributor</div>
+                  <div class="stat"><b>156</b> <span>Posts</span></div>
+                  <div class="more">▸ +2 more fields</div>
+                </div>
+                <div class="pcard">
+                  <div class="plat" style="margin-top:0"><span class="dot" style="background:#1db954"></span>Spotify</div>
+                  <div class="pname">John Doe</div>
+                  <div class="phandle">@john_doe</div>
+                  <div class="bio">music lover · 2,400+ saved tracks</div>
+                  <div class="stat"><b>234</b> <span>Following</span></div>
+                </div>
+                <div class="pcard">
+                  <div class="plat" style="margin-top:0"><span class="dot" style="background:#f0f0f0"></span>Medium</div>
+                  <div class="pname">John Doe</div>
+                  <div class="phandle">@johndoe</div>
+                  <div class="bio">writing about systems and software</div>
+                  <div class="stat"><b>1.2K</b> <span>Followers</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section-pad" id="how">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">How it works</span>
+      <h2>Three steps with zero setup</h2>
+    </div>
+    <div class="steps">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <h3>Pick your lookup</h3>
+        <p>Username, email or phone. Choose a search type and enter your query.</p>
+        <div class="step-visual">
+          <div class="mini-panel">
+            <div class="mini-tabs">
+              <span class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.5 19c1.3-2.4 3.3-3.6 5.5-3.6s4.2 1.2 5.5 3.6"/></svg>Username</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Email</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2.2 2A17 17 0 0 1 3 6.2 2 2 0 0 1 5 4Z"/></svg>Phone</span>
+            </div>
+            <div class="mini-search">
+              <span class="f">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                johndoe
+              </span>
+              <span class="go"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <h3>Watch results stream</h3>
+        <p>Sources are checked in parallel. Hits appear the instant they’re confirmed.</p>
+        <div class="step-visual">
+          <div class="mini-panel">
+            <div class="mini-sources">
+              <div class="src-row"><span class="dot" style="background:#242424"></span><span class="nm">github.com</span><span class="st found">found</span></div>
+              <div class="src-row"><span class="dot" style="background:#242424"></span><span class="nm">x.com</span><span class="st found">found</span></div>
+              <div class="src-row"><span class="dot" style="background:#242424"></span><span class="nm">reddit.com</span><span class="st found">found</span></div>
+              <div class="src-row"><span class="dot" style="background:#e1306c"></span><span class="nm">instagram.com</span><span class="st found">found</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <h3>Explore findings</h3>
+        <p>Dig into profiles, cross-reference accounts, filter and sort results.</p>
+        <div class="step-visual">
+          <div class="mini-panel">
+            <div class="mini-filters">
+              <div class="top">
+                <span class="pill">
+                  <svg width="8" height="8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5h18l-7 8v6l-4-2v-4L3 5Z"/></svg>
+                  Filters
+                </span>
+                <span>2 of 34</span>
+                <span class="clear">clear all</span>
+              </div>
+              <div class="chips">
+                <span class="on">x.com 1</span><span class="on">x.com 1</span><span>github 1</span><span>reddit 1</span><span>discord 1</span><span>twitch 1</span><span>steam 1</span><span>telegram 1</span>
+              </div>
+              <div class="row2">
+                <span class="pill">
+                  <svg width="8" height="8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7l7-4Z"/></svg>
+                  Verified
+                </span>
+                <span class="chip muted">Portland</span>
+                <span class="chip muted">No Location</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CAPABILITIES ============ -->
+<section class="section-pad" id="features" style="padding-top:20px">
+  <div class="container">
+    <div class="cap-head">
+      <span class="eyebrow">Capabilities</span>
+      <h2>Built for investigation workflows</h2>
+      <p>Profile details, linked accounts and search history. Filter, sort and export your results.</p>
+    </div>
+
+    <div class="bento">
+      <!-- REAL-TIME -->
+      <div class="bcard span-4">
+        <span class="eyebrow">Real-time</span>
+        <h3>Results as they're found</h3>
+        <p>Every platform checked independently. Results stream to your screen as they arrive.</p>
+        <div class="visual">
+          <div class="rt-list" id="rt-list">
+            <div class="rt-row is-found" data-ms="2100"><span class="dot"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="#c9d6e6" stroke-width="2"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.5-3.5 4-5 7-5s5.5 1.5 7 5"/></svg></span><span class="nm">github.com</span><span class="bar"><i></i></span><span class="res found">found · 2.1s</span></div>
+            <div class="rt-row is-found" data-ms="16200"><span class="dot"><svg width="9" height="9" viewBox="0 0 24 24" fill="#a970ff"><path d="M4 3h16v12l-4 4h-3l-3 3H8v-3H4V3Zm3 3v9h3v2l2-2h4l1-1V6H7Z"/></svg></span><span class="nm">twitch.tv</span><span class="bar"><i></i></span><span class="res found">found · 16.2s</span></div>
+            <div class="rt-row is-miss"><span class="dot"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="#8a8a8a" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M8 12h8"/></svg></span><span class="nm">steampowered.com</span><span class="bar"><i></i></span><span class="res nomatch">no match</span></div>
+            <div class="rt-row is-found" data-ms="4600"><span class="dot"><svg width="9" height="9" viewBox="0 0 24 24" fill="#ff4500"><circle cx="12" cy="13" r="5"/><circle cx="17" cy="7" r="2"/><path d="M12 6l1-3 3 1" stroke="#ff4500" stroke-width="1.6" fill="none"/></svg></span><span class="nm">reddit.com</span><span class="bar"><i></i></span><span class="res found">found · 4.6s</span></div>
+            <div class="rt-row is-found" data-ms="11300"><span class="dot"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="#e1306c" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17" cy="7" r="1" fill="#e1306c"/></svg></span><span class="nm">instagram.com</span><span class="bar"><i></i></span><span class="res found">found · 11.3s</span></div>
+            <div class="rt-row is-miss"><span class="dot"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="#8a8a8a" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M8 12h8"/></svg></span><span class="nm">spotify.com</span><span class="bar"><i></i></span><span class="res nomatch">no match</span></div>
+          </div>
+          <div class="rt-foot"><span><b id="rt-found">4</b> found</span><span id="rt-time">16.2s</span></div>
+        </div>
+      </div>
+
+      <!-- DEEP SEARCH -->
+      <div class="bcard span-4">
+        <span class="eyebrow">Deep search</span>
+        <h3>Recursive discovery</h3>
+        <p>New usernames and emails found in results trigger fresh searches.</p>
+        <div class="visual">
+          <div class="ds-graph">
+            <svg viewBox="0 0 420 190" fill="none" role="img" aria-label="A username search finds accounts. Each account reveals a new username or email, which is searched in turn and uncovers more accounts.">
+              <!-- edges -->
+              <path d="M72 96 C 100 96, 104 40, 140 40" stroke="#3b5b8a" stroke-width="1"/>
+              <path d="M72 96 C 100 96, 104 96, 140 96" stroke="#3b5b8a" stroke-width="1"/>
+              <path d="M72 96 C 100 96, 104 150, 140 150" stroke="#3b5b8a" stroke-width="1"/>
+              <path d="M262 40 C 300 40, 300 22, 330 22" stroke="#3b5b8a" stroke-width="1"/>
+              <path d="M262 40 C 300 40, 300 52, 330 52" stroke="#3b5b8a" stroke-width="1"/>
+              <path d="M262 96 C 300 96, 300 84, 330 84" stroke="#3b5b8a" stroke-width="1"/>
+              <path d="M262 96 C 300 96, 300 114, 330 114" stroke="#3b5b8a" stroke-width="1"/>
+              <path d="M262 150 C 300 150, 300 140, 330 140" stroke="#3b5b8a" stroke-width="1"/>
+              <path d="M262 150 C 300 150, 300 168, 330 168" stroke="#3b5b8a" stroke-width="1"/>
+
+              <!-- query node -->
+              <rect x="14" y="82" width="58" height="28" rx="7" fill="#1e3a5f" stroke="#2f5a8f"/>
+              <text x="43" y="96" text-anchor="middle" dominant-baseline="central" fill="#cfe3ff" font-size="9" font-family="JetBrains Mono, monospace">@alexchen</text>
+
+              <!-- middle nodes -->
+              <rect x="140" y="28" width="122" height="24" rx="6" fill="#1c1c1c" stroke="#333"/>
+              <rect x="140" y="84" width="122" height="24" rx="6" fill="#1c1c1c" stroke="#333"/>
+              <rect x="140" y="138" width="122" height="24" rx="6" fill="#1c1c1c" stroke="#333"/>
+              <circle cx="154" cy="40" r="8" fill="#3b1f5e"/><text x="154" y="40.5" text-anchor="middle" dominant-baseline="central" fill="#c084fc" font-size="7">◉</text>
+              <circle cx="154" cy="96" r="8" fill="#0f3d2e"/><text x="154" y="96.5" text-anchor="middle" dominant-baseline="central" fill="#4ade80" font-size="7">✉</text>
+              <circle cx="154" cy="150" r="8" fill="#4a1d1d"/><text x="154" y="150.5" text-anchor="middle" dominant-baseline="central" fill="#f87171" font-size="7">◎</text>
+              <text x="170" y="40" dominant-baseline="central" fill="#d5d5d5" font-size="9" font-family="JetBrains Mono, monospace">@alexbuilds</text>
+              <text x="170" y="96" dominant-baseline="central" fill="#d5d5d5" font-size="9" font-family="JetBrains Mono, monospace">alex@example.com</text>
+              <text x="170" y="150" dominant-baseline="central" fill="#d5d5d5" font-size="9" font-family="JetBrains Mono, monospace">@achen88</text>
+
+              <!-- right icons -->
+              <g>
+                <rect x="330" y="10" width="24" height="24" rx="6" fill="#1a1a1a" stroke="#2e2e2e"/><rect x="336" y="16" width="12" height="12" rx="3" fill="#3b82f6"/>
+                <rect x="330" y="40" width="24" height="24" rx="6" fill="#1a1a1a" stroke="#2e2e2e"/><rect x="336" y="46" width="12" height="12" rx="3" fill="#1f1f1f"/>
+                <rect x="330" y="72" width="24" height="24" rx="6" fill="#1a1a1a" stroke="#2e2e2e"/><circle cx="342" cy="84" r="6" fill="#ff0000"/>
+                <rect x="330" y="102" width="24" height="24" rx="6" fill="#1a1a1a" stroke="#2e2e2e"/><rect x="336" y="108" width="12" height="12" rx="3" fill="#f97316"/>
+                <rect x="330" y="128" width="24" height="24" rx="6" fill="#1a1a1a" stroke="#2e2e2e"/><circle cx="342" cy="140" r="6" fill="#22c55e"/>
+                <rect x="330" y="156" width="24" height="24" rx="6" fill="#1a1a1a" stroke="#2e2e2e"/><rect x="336" y="162" width="12" height="12" rx="3" fill="#e1306c"/>
+                <rect x="358" y="24" width="24" height="24" rx="6" fill="#1a1a1a" stroke="#2e2e2e"/><rect x="364" y="30" width="12" height="12" rx="3" fill="#111" stroke="#555"/>
+                <rect x="358" y="56" width="24" height="24" rx="6" fill="#1a1a1a" stroke="#2e2e2e"/><rect x="364" y="62" width="12" height="12" rx="3" fill="#ff4500"/>
+                <rect x="358" y="88" width="24" height="24" rx="6" fill="#1a1a1a" stroke="#2e2e2e"/><circle cx="370" cy="100" r="6" fill="#3b82f6"/>
+                <rect x="358" y="120" width="24" height="24" rx="6" fill="#1a1a1a" stroke="#2e2e2e"/><rect x="364" y="126" width="12" height="12" rx="3" fill="#1db954"/>
+                <rect x="358" y="152" width="24" height="24" rx="6" fill="#1a1a1a" stroke="#2e2e2e"/><rect x="364" y="158" width="12" height="12" rx="3" fill="#9146ff"/>
+              </g>
+            </svg>
+          </div>
+          <div class="ds-legend">
+            <span><i style="background:#3b82f6"></i>query</span>
+            <span><i style="background:#8b5cf6"></i>username</span>
+            <span><i style="background:#10b981"></i>email</span>
+            <span style="margin-left:auto">15 accounts</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- COVERAGE -->
+      <div class="bcard span-4">
+        <span class="eyebrow">Coverage</span>
+        <h3>Broad coverage</h3>
+        <p>Social networks, gaming, dev tools and forums.</p>
+        <div class="visual">
+          <div class="cov-grid" id="cov-grid"></div>
+          <div class="cov-legend"><span><i style="background:#2f6fd0"></i>hit</span><span><i style="background:#242424"></i>miss</span></div>
+        </div>
+      </div>
+
+      <!-- VIEWS -->
+      <div class="bcard span-8">
+        <span class="eyebrow">Views</span>
+        <h3>Table &amp; card views</h3>
+        <p>Review available profile details, from bios to follower counts and locations. Browse in table or card layout.</p>
+        <div class="visual">
+          <div class="vt-toggle" aria-hidden="true">
+            <span class="on"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span>
+            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg></span>
+          </div>
+          <div class="vt-wrap">
+            <div class="vt-head"><span>Platform</span><span>Followers</span><span>Location</span><span>Joined</span></div>
+            <div class="vt-row"><span class="plat"><span class="dot" style="background:#111;border:1px solid #333">X</span><span><b>Twitter</b><span>@jdoe</span></span></span><span class="num">15.2K</span><span class="loc">Portland</span><span class="joined">Jun 2017</span></div>
+            <div class="vt-row"><span class="plat"><span class="dot" style="background:#e1306c">IG</span><span><b>Instagram</b><span>@jdoe_photo</span></span></span><span class="num">8.4K</span><span class="loc">PDX</span><span class="joined">Nov 2018</span></div>
+            <div class="vt-row"><span class="plat"><span class="dot" style="background:#24292e">GH</span><span><b>GitHub</b><span>@john-doe</span></span></span><span class="num">3.1K</span><span class="loc">Portland, OR</span><span class="joined">Mar 2019</span></div>
+            <div class="vt-row"><span class="plat"><span class="dot" style="background:#0a66c2">in</span><span><b>LinkedIn</b><span>@john-doe</span></span></span><span class="num">2.1K</span><span class="loc">Portland, OR</span><span class="joined">Jan 2016</span></div>
+            <div class="vt-row"><span class="plat"><span class="dot" style="background:#ff4500">R</span><span><b>Reddit</b><span>@jdoe</span></span></span><span class="num">1.4K</span><span class="loc">Oregon</span><span class="joined">Feb 2020</span></div>
+            <div class="vt-row"><span class="plat"><span class="dot" style="background:#9146ff">T</span><span><b>Twitch</b><span>@johndoe_tv</span></span></span><span class="num">892</span><span class="loc">Oregon</span><span class="joined">Aug 2020</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HISTORY -->
+      <div class="bcard span-4">
+        <span class="eyebrow">History</span>
+        <h3>Search history</h3>
+        <p>Review past queries, search times and result counts.</p>
+        <div class="visual">
+          <div class="hist-list">
+            <div class="hist-row"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="q">johndoe</span><span class="n">7</span><span class="t now">now</span></div>
+            <div class="hist-row"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="q">kai_zen</span><span class="n">7</span><span class="t">2m</span></div>
+            <div class="hist-row"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="q">n_patel</span><span class="n">18</span><span class="t">14m</span></div>
+            <div class="hist-row"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span><span class="q">lisa.m@example.com</span><span class="n">2</span><span class="t">35m</span></div>
+            <div class="hist-row"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.5 19c1.3-2.4 3.3-3.6 5.5-3.6s4.2 1.2 5.5 3.6"/></svg></span><span class="q">devops_sam</span><span class="n">11</span><span class="t">1h</span></div>
+            <div class="hist-row"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.5 19c1.3-2.4 3.3-3.6 5.5-3.6s4.2 1.2 5.5 3.6"/></svg></span><span class="q">Jane Smith</span><span class="n">31</span><span class="t">2h</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROFILE DETAILS ============ -->
+<section class="profile-section">
+  <div class="container">
+    <div class="profile-grid">
+      <div class="profile-copy">
+        <span class="eyebrow">Profile details</span>
+        <h2>Explore matching profiles. <span class="dim">Organized for review.</span></h2>
+        <p>Review the profile details each source returns, from bios and follower counts to pinned repos and join dates. Available fields vary by platform. <b>Open the banner, expand the bio, dig into raw fields.</b> It's the real component, with sample data.</p>
+        <div class="try-line">
+          <span>try expanding</span>
+          <span class="link">+more fields</span>
+          <span class="arrow">→</span>
+        </div>
+      </div>
+
+      <div class="profile-card" role="group" aria-label="GitHub profile result for @user">
+        <div class="profile-banner" id="profile-banner" title="Open the banner"></div>
+        <div class="profile-avatar" aria-hidden="true"></div>
+        <div class="profile-body">
+          <div class="profile-plat">
+            <span class="gh"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></span>
+            GitHub
+            <span class="verified" aria-label="Verified">✓</span>
+          </div>
+          <div class="profile-name">Michael Carter</div>
+          <div class="profile-handle">@user</div>
+          <p class="profile-bio clamped" id="profile-bio">Staff engineer · building tools that make the web a better place. Open-source maintainer of half a dozen packages you've probably used. Coffee, climbing, and CLI tools.</p>
+          <a class="show-more" href="#" id="show-more" role="button">Show more</a>
+          <div class="profile-stats">
+            <span><b>3.1K</b> Followers</span>
+            <span><b>184</b> Following</span>
+            <span><b>287</b> Posts</span>
+          </div>
+          <div class="profile-fields">
+            <div class="row"><span>Location:</span> <b>Portland, OR</b></div>
+            <div class="row"><span>Email:</span> <b>user@example.com</b></div>
+            <div class="row"><span>Website:</span> <a href="https://example.com" target="_blank" rel="noopener">example.com</a></div>
+            <div class="row"><span>Joined:</span> <b>Mar 12, 2014</b></div>
+            <div class="row"><span>Last active:</span> <b>Apr 22, 2025</b></div>
+            <div class="extra-fields" id="extra-fields">
+              <div class="row"><span>Company:</span> <b>@acme-labs</b></div>
+              <div class="row"><span>Repositories:</span> <b>64 public</b></div>
+              <div class="row"><span>Pinned:</span> <b>fast-json, tiny-router, cli-kit</b></div>
+              <div class="row"><span>Twitter:</span> <a href="#" data-toast="Sample data">@michaelcarter</a></div>
+              <div class="row"><span>Blog:</span> <a href="#" data-toast="Sample data">michaelcarter.dev</a></div>
+              <div class="row"><span>Organizations:</span> <b>3</b></div>
+              <div class="row"><span>Contributions:</span> <b>1,284 last year</b></div>
+            </div>
+          </div>
+          <button class="more-fields-btn" id="more-fields-btn" aria-expanded="false">
+            <span class="tri">▶</span> <span id="more-fields-label">+7 more fields</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECURITY ============ -->
+<section class="section-pad" id="security" style="padding-top:40px">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Security</span>
+      <h2>Your searches stay protected</h2>
+      <p>Results are processed transiently rather than written to our database. The query and result count are saved to your history; the findings are returned to your browser without creating a stored archive.</p>
+    </div>
+    <div class="security-grid">
+      <div class="sec-card">
+        <div class="top">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+          <span class="eyebrow">Accounts</span>
+        </div>
+        <h3>Credentials protected at rest</h3>
+        <p>Passwords are stored only as bcrypt hashes and sessions as one-way digests. Every signed-in device can be revoked from settings.</p>
+      </div>
+      <div class="sec-card">
+        <div class="top">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg>
+          <span class="eyebrow">OSINT</span>
+        </div>
+        <h3>Where results come from</h3>
+        <p>Fingerprint queries supported platforms and third-party search providers when you run a search. Available information varies by source.</p>
+      </div>
+      <div class="sec-card">
+        <div class="top">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+          <span class="eyebrow">History</span>
+        </div>
+        <h3>Search history</h3>
+        <p>Review past queries, search times, and result counts. Delete any entry, clear it all, or turn history off in settings.</p>
+      </div>
+      <div class="sec-card">
+        <div class="top">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7l7-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+          <span class="eyebrow">Privacy</span>
+        </div>
+        <h3>Your data, your call</h3>
+        <p>We don’t sell your personal information. Use our <a href="#" data-toast="Contact form is outside this replica">contact form</a> to delete your account or data.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ API ============ -->
+<section class="section-pad" style="padding-top:20px">
+  <div class="container">
+    <div class="api-grid">
+      <div class="api-copy">
+        <div class="badge">API <span class="soon">Coming soon</span></div>
+        <h2>Fetch any platform with one <span class="blue">GET.</span></h2>
+        <p>Every platform we support sits behind a predictable URL: <code>/v1/{platform}/{handle}</code>. Plain HTTP, JSON out. No SDK, no client library, no abstractions in the way.</p>
+        <ul class="api-checks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5L20 7"/></svg>Same enriched profiles the dashboard renders</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5L20 7"/></svg>Predictable URLs, easy to cache and debug</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5L20 7"/></svg>Per-key auth with rate limits and audit logs</li>
+        </ul>
+        <div class="api-cta">
+          <a class="btn btn-primary btn-lg" href="#" data-toast="Waitlist form is outside this replica">Join the API waitlist</a>
+          <span class="note">We'll reply when keys are ready.</span>
+        </div>
+      </div>
+
+      <div class="code-card">
+        <div class="code-tabs" role="tablist" aria-label="Code language">
+          <button role="tab" aria-selected="true" data-lang="go">Go</button>
+          <button role="tab" aria-selected="false" data-lang="node">Node.js</button>
+          <button role="tab" aria-selected="false" data-lang="python">Python</button>
+          <button role="tab" aria-selected="false" data-lang="ruby">Ruby</button>
+          <button role="tab" aria-selected="false" data-lang="curl">cURL</button>
+          <span class="fname" id="code-fname">main.go</span>
+        </div>
+        <div class="code-body">
+          <button class="copy-btn" id="copy-btn" type="button">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+            Copy
+          </button>
+          <pre><code id="code-block"></code></pre>
+        </div>
+        <div class="code-foot"><span class="prompt">$</span><span id="code-cmd">go get github.com/valyala/fasthttp</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section-pad" style="padding-top:40px">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Real users</span>
+      <h2>What people are saying</h2>
+    </div>
+    <div class="quotes">
+      <figure class="quote">
+        <span class="mark" aria-hidden="true">“</span>
+        <blockquote>Your OSINT tool is killer! Maybe one of the most comprehensive ones I’ve used yet! Did you vibecode that?</blockquote>
+        <figcaption>via Reddit DM</figcaption>
+      </figure>
+      <figure class="quote">
+        <span class="mark" aria-hidden="true">“</span>
+        <blockquote>It is so refreshing to see someone get it “right” and release a tool that delivers results alongside the heavyweights and makes it look so easy.</blockquote>
+        <figcaption><a href="https://www.reddit.com/r/osinttools/comments/1u9najr/comment/ota4672/" target="_blank" rel="noopener">u/Jasper_Norton on r/osinttools</a></figcaption>
+      </figure>
+      <figure class="quote">
+        <span class="mark" aria-hidden="true">“</span>
+        <blockquote>this is crazy wtf, first free reverse email search tool ive seen that actually works. and this well</blockquote>
+        <figcaption><a href="https://www.reddit.com/r/osinttools/comments/1u9najr/comment/osjdb16/" target="_blank" rel="noopener">u/randomdudewhodkshit on r/osinttools</a></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section-pad" style="padding-top:20px">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq-list" id="faq-list">
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">How does Fingerprint work? <span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-panel"><div><p>Fingerprint is online investigation software. Enter a username, email address or phone number to look for linked accounts as results arrive. Explore username search or use People Search for name lookups.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">Is Fingerprint a data broker? <span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-panel"><div><p>No. Fingerprint is a software company. We sell subscriptions to our investigation software and do not sell our users' personal information.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">How do I remove my information from Fingerprint? <span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-panel"><div><p>Use the email opt-out to verify your address with a code and block new searches for it. For other identifiers, submit an opt-out request.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">What platforms does Fingerprint search? <span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-panel"><div><p>Social Search covers social networks, developer communities, gaming services and other online platforms. Supported platforms vary by search type.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">How accurate are Fingerprint search results? <span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-panel"><div><p>A search match is a research lead; it does not confirm a person's identity. Compare names, photos, bios and linked accounts to assess whether accounts belong to the same person.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">Is Fingerprint free? <span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-panel"><div><p>Try a free username, email or phone search without an account or payment card. A free account includes a monthly search allowance and search history. Paid plans add exports and higher allowances; see the pricing page for details.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">Does Fingerprint store search results? <span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-panel"><div><p>We do not store search results. You can disable search history in the settings.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">What can I use Fingerprint for? <span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-panel"><div><p>Private investigations, fraud and scam investigations, impersonation cases and checking your own digital footprint. Our OSINT search tools help you compare findings across sources, subject to our Terms of Service.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">Do I need technical skills to use Fingerprint? <span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-panel"><div><p>No. Choose a search type, enter a username, email address or phone number, and review the results in your browser. No coding or installation is required.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta">
+  <div class="container">
+    <a class="brand" href="index.html" aria-label="fingerprint.to">
+      <svg class="mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="22" height="22" rx="6" fill="#1e6dd5"/>
+        <path d="M12 6.5c-2.6 0-4.7 2.1-4.7 4.7v2.2c0 1.3.3 2.5.9 3.6M12 8.9c-1.3 0-2.3 1-2.3 2.3v2.2c0 1.2.2 2.3.7 3.3M14.3 15.9c.2-.8.3-1.7.3-2.5v-2.2c0-1.4-.6-2.7-1.5-3.6" stroke="#bfdbfe" stroke-width="1.1" stroke-linecap="round"/>
+      </svg>
+      <span>fingerprint.to</span>
+    </a>
+    <h2>Start with a lead.</h2>
+    <p>Start your next investigation in seconds.</p>
+    <div class="actions">
+      <a class="btn btn-primary btn-lg" href="#" data-toast="Sign up is outside this replica">Start now</a>
+      <a class="btn btn-outline btn-lg" href="demo.html">Demo</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <svg class="mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="22" height="22" rx="6" fill="#1e6dd5"/>
+            <path d="M12 6.5c-2.6 0-4.7 2.1-4.7 4.7v2.2c0 1.3.3 2.5.9 3.6M12 8.9c-1.3 0-2.3 1-2.3 2.3v2.2c0 1.2.2 2.3.7 3.3M14.3 15.9c.2-.8.3-1.7.3-2.5v-2.2c0-1.4-.6-2.7-1.5-3.6" stroke="#bfdbfe" stroke-width="1.1" stroke-linecap="round"/>
+          </svg>
+          <span>fingerprint.to</span>
+        </a>
+        <div class="flag"><span class="us" aria-hidden="true"></span> Made in the USA</div>
+        <div class="copy">© 2026 Fingerprint Technologies LLC</div>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#security">Security</a>
+        <a href="#" data-toast="Pricing page is outside this replica">Pricing</a>
+      </div>
+      <div class="footer-col">
+        <h4>Search</h4>
+        <a href="#" data-toast="OSINT tools page is outside this replica">OSINT Search Tools</a>
+        <a href="#" data-toast="Username search page is outside this replica">Username Search</a>
+        <a href="#" data-toast="Email search page is outside this replica">Email Search</a>
+        <a href="#" data-toast="Phone search page is outside this replica">Phone Search</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#" data-toast="About page is outside this replica">About</a>
+        <a href="#" data-toast="Blog is outside this replica">Blog</a>
+        <a href="#" data-toast="Contact page is outside this replica">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#" data-toast="Opt out page is outside this replica">Opt Out</a>
+        <a href="#" data-toast="Privacy page is outside this replica">Privacy</a>
+        <a href="#" data-toast="Terms page is outside this replica">Terms</a>
+      </div>
+    </div>
+    <p class="replica-note">
+      Independent, open-source UI replica built for educational and research purposes.
+      Not affiliated with, endorsed by, or operated by Fingerprint Technologies LLC.
+      All trademarks and original copy remain the property of their respective owners.
+      <a href="#" data-toast="See README.md in the project repository">Source &amp; license</a>
+    </p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

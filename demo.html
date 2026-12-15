@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Search | Fingerprint</title>
+<meta name="description" content="Try a username, email or phone search with Fingerprint.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%231e6dd5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="index.html" aria-label="fingerprint.to home">
+      <svg class="mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg-mark2" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#1e3a8a"/>
+          </linearGradient>
+        </defs>
+        <rect x="1" y="1" width="22" height="22" rx="6" fill="url(#lg-mark2)"/>
+        <path d="M12 6.5c-2.6 0-4.7 2.1-4.7 4.7v2.2c0 1.3.3 2.5.9 3.6M12 8.9c-1.3 0-2.3 1-2.3 2.3v2.2c0 1.2.2 2.3.7 3.3M12 11.3c.6 0 1.1.5 1.1 1.1v2.4c0 1.4-.4 2.7-1.1 3.8M14.3 15.9c.2-.8.3-1.7.3-2.5v-2.2c0-1.4-.6-2.7-1.5-3.6M16.7 11.2c0-2.6-2.1-4.7-4.7-4.7" stroke="#bfdbfe" stroke-width="1.1" stroke-linecap="round"/>
+      </svg>
+      <span>fingerprint.to</span>
+    </a>
+    <div class="nav-links">
+      <a href="demo.html">Demo</a>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#security">Security</a>
+      <a href="#" data-toast="Pricing page is outside this replica">Pricing</a>
+      <a href="#" data-toast="Blog is outside this replica">Blog</a>
+    </div>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#" data-toast="Login is outside this replica">Log in</a>
+      <a class="btn btn-primary" href="#" data-toast="Sign up is outside this replica">Sign up</a>
+    </div>
+  </nav>
+</header>
+
+<main class="demo-main" id="main">
+  <h1 class="sr-only">Try a username, email or phone search with Fingerprint</h1>
+
+  <div class="container">
+    <div class="demo-top">
+      <div class="demo-searchbox">
+        <div class="segmented" role="group" aria-label="Search type" data-segmented>
+          <button type="button" aria-pressed="true" data-type="username">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.5 19c1.3-2.4 3.3-3.6 5.5-3.6s4.2 1.2 5.5 3.6"/></svg>
+            Username
+          </button>
+          <button type="button" aria-pressed="false" data-type="email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+            Email
+          </button>
+          <button type="button" aria-pressed="false" data-type="phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2.2 2A17 17 0 0 1 3 6.2 2 2 0 0 1 5 4Z"/></svg>
+            Phone
+          </button>
+        </div>
+
+        <form class="search-row" data-demo-search>
+          <div class="search-field">
+            <svg class="lead-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="text" id="demo-query" placeholder="Enter a username..." aria-label="Username" autocomplete="off" spellcheck="false">
+            <svg class="target-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg>
+          </div>
+          <button class="btn btn-primary" type="submit" id="demo-search-btn" disabled>
+            <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            Search
+          </button>
+        </form>
+
+        <div class="demo-legal legal">
+          <p>By using this search you agree to our <a href="#" data-toast="Terms page is outside this replica">Terms</a> and <a href="#" data-toast="Privacy page is outside this replica">Privacy Policy</a>.<br>We don't store any data from the search results. <a href="#" data-toast="Opt out page is outside this replica">Opt out</a>.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- empty -->
+    <div class="demo-state demo-empty" id="state-empty">
+      <div class="icon-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </div>
+      <h2>Search social accounts</h2>
+      <p>Enter a query above to get started.</p>
+    </div>
+
+    <!-- searching -->
+    <div class="demo-state demo-searching" id="state-searching" hidden>
+      <div class="icon-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </div>
+      <h2>Searching...</h2>
+      <p>Results will appear here as matching profiles are found.</p>
+      <p class="status-line" id="search-status">Verifying before the search starts</p>
+    </div>
+
+    <!-- results -->
+    <div class="demo-results" id="state-results" aria-live="polite">
+      <div class="results-head">
+        <span><b id="res-count">0</b> profiles found · <span id="res-time">0.0s</span></span>
+      </div>
+      <div class="results-chips" id="res-chips"></div>
+
+      <div class="results-toolbar">
+        <label class="f-input">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="text" id="res-filter" placeholder="Filter results..." aria-label="Filter results">
+        </label>
+        <button class="tbtn" type="button" id="filters-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5h18l-7 8v6l-4-2v-4L3 5Z"/></svg>
+          Filters
+        </button>
+        <span class="count" id="res-count-inline">0 found</span>
+        <span class="spacer"></span>
+        <div class="views" role="group" aria-label="View">
+          <button type="button" class="on" data-view="grid" aria-label="Card view">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg>
+          </button>
+          <button type="button" data-view="table" aria-label="Table view">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+        <button class="tbtn" type="button" id="export-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v11M7 11l5 5 5-5M4 20h16"/></svg>
+          Export
+        </button>
+      </div>
+
+      <div class="results-grid" id="results-grid"></div>
+      <div class="results-table-wrap" id="results-table">
+        <table class="rtable">
+          <thead><tr><th>Platform</th><th>Followers</th><th>Location</th><th>Joined</th></tr></thead>
+          <tbody id="results-tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="results-cta">
+        <div>
+          <h3>Like what you see?</h3>
+          <p>Create an account to search by name too and save your search history.</p>
+        </div>
+        <a class="btn btn-primary btn-lg" href="#" data-toast="Sign up is outside this replica">Sign up free
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- profile drawer -->
+<div class="drawer-backdrop" id="drawer-backdrop"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Profile details">
+  <div class="drawer-head">
+    <span class="t" id="drawer-title">Profile details</span>
+    <button class="drawer-close" id="drawer-close" type="button" aria-label="Close">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="drawer-body" id="drawer-body"></div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/demo.js"></script>
+</body>
+</html>
