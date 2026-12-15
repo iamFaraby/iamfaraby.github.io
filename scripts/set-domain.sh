@@ -10,7 +10,7 @@ if [ -z "$DOMAIN" ]; then
 fi
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-GH_USER="${2:-$(git -C "$ROOT" remote get-url origin 2>/dev/null | sed -n 's#.*github\.com[:/]\([^/]*\)/.*#\1#p')}"
+GH_USER="${2:-$(git -C "$ROOT" remote get-url origin 2>/dev/null | sed -n 's#.*github\.com[:/]\([^/]*\)/.*#\1#p' || true)}"
 GH_USER="${GH_USER:-iamFaraby}"
 printf '%s\n' "$DOMAIN" > "$ROOT/CNAME"
 echo "Wrote $ROOT/CNAME -> $DOMAIN"
