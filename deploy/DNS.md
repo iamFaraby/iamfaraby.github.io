@@ -36,9 +36,9 @@ works without extra tricks.
 
 The repo is already a git repo on `main` — no build step, so Pages serves it as-is.
 
-1. **Push to GitHub** (create an empty repo, then):
+1. **Push to GitHub** (create an empty repo named `fingerprint-replica`, then):
    ```bash
-   git remote add origin https://github.com/YOUR-USER/fingerprint-replica.git
+   git remote add origin https://github.com/iamFaraby/fingerprint-replica.git
    git push -u origin main
    ```
 2. **Enable Pages** — repo → *Settings* → *Pages* → Source: *Deploy from a branch* →
@@ -61,11 +61,11 @@ The repo is already a git repo on `main` — no build step, so Pages serves it a
    | `AAAA` | `@` | `2606:50c0:8002::153` |
    | `AAAA` | `@` | `2606:50c0:8003::153` |
 
-   And for `www` (replace `YOUR-USER` with your GitHub username):
+   And for `www`:
 
    | Type | Name | Value |
    | --- | --- | --- |
-   | `CNAME` | `www` | `YOUR-USER.github.io` |
+   | `CNAME` | `www` | `iamFaraby.github.io` |
 
    If you only use `www`, a single `CNAME` record pointing at `YOUR-USER.github.io` is enough
    and you can skip the `A`/`AAAA` rows.
