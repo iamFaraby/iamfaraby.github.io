@@ -1,0 +1,5 @@
+# Copy this file to ./CNAME (repo root) and replace the value with your domain.
+# GitHub Pages reads ./CNAME on the published branch and serves that hostname.
+# Example:
+#   echo "fingerprint-replica.site" > CNAME
+fingerprint-replica.site

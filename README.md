@@ -45,13 +45,21 @@ and publish directory `.`.
 
 ### Using a custom domain
 
+Full record-by-record instructions (Cloudflare Pages, GitHub Pages, Netlify, Vercel) are in
+[`deploy/DNS.md`](deploy/DNS.md). For GitHub Pages there's also a helper:
+
+```bash
+./scripts/set-domain.sh your-domain.site   # writes CNAME and prints the DNS records
+```
+
 1. Buy the domain (or use one you already own).
 2. Add it in your host's dashboard and follow the DNS instructions (usually a `CNAME` for
    `www` and an `A`/`ALIAS` for the apex).
 3. HTTPS is issued automatically by GitHub Pages, Cloudflare Pages, Netlify and Vercel.
 
-> `fingerprint.site` itself is currently a parked domain listed for sale by a third party —
-> it is not owned by this project. Point your own domain at your deployment instead.
+> `fingerprint.site`, `footprint.to` and `fingerprint.com` are all taken — the first two are
+> parked and for sale by third parties, the third is an active company site. None of them
+> belong to this project. Use your own domain instead.
 
 ## Customising
 
