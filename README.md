@@ -1,4 +1,6 @@
-# fingerprint.site — open-source UI replica of fingerprint.to
+# fingerprint-replica — open-source UI replica of fingerprint.to
+
+**Live: https://iamfaraby.github.io/ · https://iamfaraby.github.io/demo.html**
 
 A faithful, dependency-free static rebuild of the **fingerprint.to** landing page and demo
 search experience, released under the MIT License and free for anyone, anywhere, forever.
